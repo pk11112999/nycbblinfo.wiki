@@ -32,11 +32,11 @@ The results provide a series of links to the appropriate City web pages for the 
 
 - install dependencies
 
-npm install
+`npm install`
 
 - serve with hot reload at localhost:8080
 
-npm run dev
+`npm run dev`
 
 ## Disclaimer # 
 Do not rely on the accuracy of the tool, as it is only meant to simplify the process of getting to the information based on a BBL number. Errors in coding may result in inaccurate results. I make no representations the accuracy of the information.
