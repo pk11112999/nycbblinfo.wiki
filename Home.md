@@ -26,7 +26,15 @@ Block and lot are the numbers indicated on the city's tax map for where the prop
 Manhattan Block 122 Lot 1 (written out -- with or without commas)  
 
 The search feature validates input as to the expected format for numeric inputs (it does not yet parse text).  
-The results provide a series of links to the appropriate City web pages for the inputted BBL.  
+The results provide a series of links to the appropriate City web pages for the inputted BBL.
+
+## Build Setup
+
+- install dependencies
+npm install
+
+- serve with hot reload at localhost:8080
+npm run dev
 
 ## Disclaimer # 
 Do not rely on the accuracy of the tool, as it is only meant to simplify the process of getting to the information based on a BBL number. Errors in coding may result in inaccurate results. I make no representations the accuracy of the information.
