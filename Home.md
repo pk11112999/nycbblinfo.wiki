@@ -31,9 +31,11 @@ The results provide a series of links to the appropriate City web pages for the 
 ## Build Setup
 
 - install dependencies
+
 npm install
 
 - serve with hot reload at localhost:8080
+
 npm run dev
 
 ## Disclaimer # 
